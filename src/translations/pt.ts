@@ -179,7 +179,29 @@ export const ptTranslations = {
   'portfolio.projects.kubernetes.description': 'Monitoramento de APIs utilizando Kubernetes com alertas automáticos e integração com ferramentas como Prometheus e Grafana.',
 
   'portfolio.projects.reports.title': 'Geração de Relatórios Automatizados',
-  'portfolio.projects.reports.description': 'API para criação e envio de relatórios customizados de forma automatizada.',
+  'portfolio.projects.logs.description': 'Centralized log management and analytics platform with real-time processing, search capabilities, and intelligent alerting.',
+
+  // FAQ
+  'faq.title': 'Perguntas Frequentes',
+  'faq.subtitle': 'Tire suas dúvidas sobre nossos serviços e como trabalhamos',
+  'faq.q1.question': 'Quanto tempo leva para implementar uma solução de monitoramento?',
+  'faq.q1.answer': 'O tempo varia conforme a complexidade da infraestrutura, mas geralmente implementamos uma base sólida de monitoramento em 2 a 4 semanas.',
+  'faq.q2.question': 'Vocês atendem quais plataformas de nuvem?',
+  'faq.q2.answer': 'Trabalhamos com as principais nuvens do mercado: AWS, Google Cloud (GCP) e Azure, além de ambientes On-premise e híbridos.',
+  'faq.q3.question': 'Como funciona o Diagnóstico Gratuito?',
+  'faq.q3.answer': 'Realizamos uma reunião técnica para entender seu ambiente atual e, em seguida, entregamos um relatório com pontos de melhoria, riscos identificados e recomendações de automação.',
+  'faq.q4.question': 'A Oppervision oferece suporte contínuo após o projeto?',
+  'faq.q4.answer': 'Sim, oferecemos planos de sustentação e evolução para garantir que sua infraestrutura continue performando e evoluindo conforme seu negócio cresce.',
+
+  // Additional Home Content
+  'home.diagnostic.benefit1': 'Identificação de gargalos críticos',
+  'home.diagnostic.benefit2': 'Relatório detalhado de economia cloud',
+  'home.diagnostic.benefit3': 'Checklist de segurança e compliance',
+  'home.diagnostic.benefit4': 'Plano de ação para automação prioritária',
+
+  // Testimonials (Generic/Translated)
+  'testimonials.title': 'Depoimentos de Clientes',
+  'testimonials.subtitle': 'O que dizem sobre nossas soluções e resultados',
 
   'portfolio.projects.traffic.title': 'Dashboard de Tráfego de Rede em Tempo Real',
   'portfolio.projects.traffic.description': 'Aplicação em Python e Streamlit para monitoramento em tempo real de tráfego de rede, incluindo visualizações dinâmicas e métricas detalhadas.',

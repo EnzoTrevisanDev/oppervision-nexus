@@ -1,8 +1,9 @@
 
 import { motion } from "framer-motion";
-import { ChevronLeft, ChevronRight, Star } from "lucide-react";
+import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const testimonials = [
   {
@@ -25,18 +26,12 @@ const testimonials = [
     role: "DevOps Lead at CloudFirst",
     rating: 5,
     project: "Kubernetes Monitoring"
-  },
-  {
-    quote: "The cloud migration was seamless and resulted in 45% cost reduction with 300% performance improvement. Highly recommended!",
-    author: "Roberto Silva",
-    role: "IT Director at LegacyCorp",
-    rating: 5,
-    project: "Cloud Migration"
   }
 ];
 
 const ClientTestimonials = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const { t } = useLanguage();
 
   const nextTestimonial = () => {
     setCurrentIndex((prev) => (prev + 1) % testimonials.length);
@@ -49,77 +44,87 @@ const ClientTestimonials = () => {
   const currentTestimonial = testimonials[currentIndex];
 
   return (
-    <div className="bg-white rounded-xl shadow-lg p-8 mb-12">
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="text-center mb-8"
-      >
-        <h3 className="text-3xl font-bold text-primary mb-4">Client Testimonials</h3>
-        <p className="text-gray-600">What my clients say about working with me</p>
-      </motion.div>
-
-      <div className="relative max-w-4xl mx-auto">
+    <section className="py-20 bg-white overflow-hidden">
+      <div className="container mx-auto px-4">
         <motion.div
-          key={currentIndex}
-          initial={{ opacity: 0, x: 50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.5 }}
-          className="text-center"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="text-center mb-12"
         >
-          <div className="flex justify-center mb-4">
-            {Array.from({ length: currentTestimonial.rating }).map((_, i) => (
-              <Star key={i} className="w-5 h-5 text-yellow-500 fill-current" />
-            ))}
-          </div>
-          
-          <blockquote className="text-xl text-gray-700 italic mb-6 leading-relaxed">
-            "{currentTestimonial.quote}"
-          </blockquote>
-          
-          <div className="mb-4">
-            <div className="font-semibold text-primary text-lg">{currentTestimonial.author}</div>
-            <div className="text-gray-600">{currentTestimonial.role}</div>
-            <div className="text-sm text-accent font-medium mt-1">
-              Project: {currentTestimonial.project}
-            </div>
-          </div>
+          <h2 className="text-3xl font-bold text-primary mb-4">{t('testimonials.title')}</h2>
+          <p className="text-lg text-muted-foreground">{t('testimonials.subtitle')}</p>
         </motion.div>
 
-        {/* Navigation */}
-        <div className="flex justify-center items-center gap-4 mt-8">
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={prevTestimonial}
-            className="rounded-full p-2"
-          >
-            <ChevronLeft className="w-4 h-4" />
-          </Button>
-          
-          <div className="flex gap-2">
-            {testimonials.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => setCurrentIndex(index)}
-                className={`w-3 h-3 rounded-full transition-colors ${
-                  index === currentIndex ? "bg-accent" : "bg-gray-300"
-                }`}
-              />
-            ))}
+        <div className="relative max-w-4xl mx-auto">
+          <div className="absolute -top-4 -left-4 text-accent/10">
+            <Quote size={80} fill="currentColor" />
           </div>
           
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={nextTestimonial}
-            className="rounded-full p-2"
-          >
-            <ChevronRight className="w-4 h-4" />
-          </Button>
+          <div className="bg-secondary/20 rounded-2xl p-8 md:p-12 relative z-10">
+            <motion.div
+              key={currentIndex}
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              exit={{ opacity: 0, x: -20 }}
+              transition={{ duration: 0.3 }}
+              className="text-center"
+            >
+              <div className="flex justify-center mb-6">
+                {Array.from({ length: currentTestimonial.rating }).map((_, i) => (
+                  <Star key={i} className="w-5 h-5 text-yellow-500 fill-current" />
+                ))}
+              </div>
+              
+              <blockquote className="text-xl md:text-2xl text-primary italic mb-8 leading-relaxed font-medium">
+                "{currentTestimonial.quote}"
+              </blockquote>
+              
+              <div>
+                <div className="font-bold text-primary text-lg">{currentTestimonial.author}</div>
+                <div className="text-muted-foreground">{currentTestimonial.role}</div>
+                <div className="inline-block px-3 py-1 bg-accent/10 text-accent rounded-full text-sm font-semibold mt-4">
+                  {currentTestimonial.project}
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Navigation */}
+            <div className="flex justify-center items-center gap-6 mt-10">
+              <Button
+                variant="ghost"
+                size="icon"
+                onClick={prevTestimonial}
+                className="rounded-full hover:bg-accent hover:text-white transition-colors"
+              >
+                <ChevronLeft className="w-6 h-6" />
+              </Button>
+              
+              <div className="flex gap-2">
+                {testimonials.map((_, index) => (
+                  <button
+                    key={index}
+                    onClick={() => setCurrentIndex(index)}
+                    className={`h-2 rounded-full transition-all duration-300 ${
+                      index === currentIndex ? "w-8 bg-accent" : "w-2 bg-accent/20"
+                    }`}
+                  />
+                ))}
+              </div>
+              
+              <Button
+                variant="ghost"
+                size="icon"
+                onClick={nextTestimonial}
+                className="rounded-full hover:bg-accent hover:text-white transition-colors"
+              >
+                <ChevronRight className="w-6 h-6" />
+              </Button>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

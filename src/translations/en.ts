@@ -202,4 +202,26 @@ export const enTranslations = {
 
   'portfolio.projects.logs.title': 'Log Analytics Platform',
   'portfolio.projects.logs.description': 'Centralized log management and analytics platform with real-time processing, search capabilities, and intelligent alerting.',
+
+  // FAQ
+  'faq.title': 'Frequently Asked Questions',
+  'faq.subtitle': 'Find answers to common questions about our services and how we work',
+  'faq.q1.question': 'How long does it take to implement a monitoring solution?',
+  'faq.q1.answer': 'The time varies depending on the complexity of the infrastructure, but we usually implement a solid monitoring base in 2 to 4 weeks.',
+  'faq.q2.question': 'Which cloud platforms do you support?',
+  'faq.q2.answer': 'We work with the main cloud providers in the market: AWS, Google Cloud (GCP), and Azure, as well as On-premise and hybrid environments.',
+  'faq.q3.question': 'How does the Free Diagnostic work?',
+  'faq.q3.answer': 'We conduct a technical meeting to understand your current environment and then deliver a report with improvement points, identified risks, and automation recommendations.',
+  'faq.q4.question': 'Does Oppervision offer ongoing support after the project?',
+  'faq.q4.answer': 'Yes, we offer maintenance and evolution plans to ensure your infrastructure continues to perform and evolve as your business grows.',
+
+  // Additional Home Content
+  'home.diagnostic.benefit1': 'Identification of critical bottlenecks',
+  'home.diagnostic.benefit2': 'Detailed cloud savings report',
+  'home.diagnostic.benefit3': 'Security and compliance checklist',
+  'home.diagnostic.benefit4': 'Priority automation action plan',
+
+  // Testimonials
+  'testimonials.title': 'Client Testimonials',
+  'testimonials.subtitle': 'What our clients say about our solutions and results',
 };
