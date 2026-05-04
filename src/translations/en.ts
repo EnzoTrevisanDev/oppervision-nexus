@@ -224,4 +224,29 @@ export const enTranslations = {
   // Testimonials
   'testimonials.title': 'Client Testimonials',
   'testimonials.subtitle': 'What our clients say about our solutions and results',
+
+  // Landing Portfolio Section
+  'landing.portfolio.title': 'Solutions Portfolio',
+  'landing.portfolio.subtitle': 'What Oppervision can do for your business',
+  'landing.portfolio.capabilities.title': 'Capabilities',
+  'landing.portfolio.models.title': 'Engagement Models',
+  
+  'landing.portfolio.legacy.title': 'Legacy Systems Modernization',
+  'landing.portfolio.legacy.description': 'Transforming old systems into modern, scalable, and efficient solutions.',
+  'landing.portfolio.data.title': 'Data Engineering & AI',
+  'landing.portfolio.data.description': 'Advanced solutions for data collection, processing, and AI-driven analysis.',
+  'landing.portfolio.products.title': 'Digital Product Development',
+  'landing.portfolio.products.description': 'Creating innovative digital products, from concept to launch.',
+  'landing.portfolio.cloud.title': 'Cloud Consulting',
+  'landing.portfolio.cloud.description': 'Optimization, migration, and infrastructure management in cloud environments.',
+  'landing.portfolio.support.title': 'Monitoring & Support',
+  'landing.portfolio.support.description': 'Proactive monitoring and specialized support to ensure business stability.',
+
+  'landing.portfolio.project.title': 'Project-Based Consulting',
+  'landing.portfolio.project.description': 'Deliveries focused on specific goals with defined scope and deadlines.',
+  'landing.portfolio.bodyshop.title': 'Body Shop / Allocation',
+  'landing.portfolio.bodyshop.description': 'Specialized professionals directly integrated into your team.',
+  'landing.portfolio.squads.title': 'Managed Squads',
+  'landing.portfolio.squads.description': 'Agile, multidisciplinary teams focused on continuous value delivery.',
+  'landing.portfolio.viewFull': 'View Full Portfolio',
 };

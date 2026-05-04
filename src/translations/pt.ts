@@ -205,4 +205,29 @@ export const ptTranslations = {
 
   'portfolio.projects.traffic.title': 'Dashboard de Tráfego de Rede em Tempo Real',
   'portfolio.projects.traffic.description': 'Aplicação em Python e Streamlit para monitoramento em tempo real de tráfego de rede, incluindo visualizações dinâmicas e métricas detalhadas.',
+
+  // Landing Portfolio Section
+  'landing.portfolio.title': 'Portfólio de Soluções',
+  'landing.portfolio.subtitle': 'O que a Oppervision pode fazer pelo seu negócio',
+  'landing.portfolio.capabilities.title': 'Capacidades',
+  'landing.portfolio.models.title': 'Modelos de Atuação',
+  
+  'landing.portfolio.legacy.title': 'Modernização de Sistemas Legados',
+  'landing.portfolio.legacy.description': 'Transformamos seus sistemas antigos em soluções modernas, escaláveis e eficientes.',
+  'landing.portfolio.data.title': 'Engenharia de Dados e IA',
+  'landing.portfolio.data.description': 'Soluções avançadas para coleta, processamento e análise de dados impulsionadas por IA.',
+  'landing.portfolio.products.title': 'Desenvolvimento de Produtos Digitais',
+  'landing.portfolio.products.description': 'Criação de produtos digitais inovadores, do conceito ao lançamento.',
+  'landing.portfolio.cloud.title': 'Consultoria em Nuvem (Cloud)',
+  'landing.portfolio.cloud.description': 'Otimização, migração e gestão de infraestrutura em ambientes de nuvem.',
+  'landing.portfolio.support.title': 'Monitoramento e Suporte',
+  'landing.portfolio.support.description': 'Acompanhamento proativo e suporte especializado para garantir a estabilidade do seu negócio.',
+
+  'landing.portfolio.project.title': 'Consultoria por Projeto',
+  'landing.portfolio.project.description': 'Entregas focadas em objetivos específicos com escopo e prazos definidos.',
+  'landing.portfolio.bodyshop.title': 'Body Shop / Alocação',
+  'landing.portfolio.bodyshop.description': 'Profissionais especializados integrados diretamente à sua equipe.',
+  'landing.portfolio.squads.title': 'Squads Gerenciados',
+  'landing.portfolio.squads.description': 'Times ágeis e multidisciplinares focados na entrega contínua de valor.',
+  'landing.portfolio.viewFull': 'Ver Portfólio Completo',
 };

@@ -8,6 +8,7 @@ import TechnologyShowcase from "../components/TechnologyShowcase";
 import ClientTestimonials from "../components/portfolio/ClientTestimonials";
 import FAQ from "../components/FAQ";
 import SEO from "../components/SEO";
+import LandingPortfolio from "../components/LandingPortfolio";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { useNavigate } from "react-router-dom";
@@ -159,6 +160,8 @@ const Index = () => {
           </motion.div>
         </div>
       </section>
+
+      <LandingPortfolio />
 
       {/* Seções de 3 a 9 ocultadas conforme solicitado */}
       {false && (
@@ -320,10 +323,9 @@ const Index = () => {
               </div>
             </div>
           </section>
-
-          <Footer />
         </>
       )}
+      <Footer />
     </div>
   );
 };
